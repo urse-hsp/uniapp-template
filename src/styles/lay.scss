@@ -1,0 +1,193 @@
+/*
+  * 布局类
+  @use '@/styles/lay.scss' as lay;
+*/
+@use "@/styles/uni.scss" as *;
+
+
+.flex {
+  display: flex;
+}
+.flex1 {
+  flex: 1;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-item-center {
+  display: flex;
+  align-items: center;
+}
+
+.flex__between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-cloumn-between {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+
+
+
+
+
+
+/*
+ * 以下为自定义
+*/
+
+.primary-color {
+  color: $uni-color-primary;
+}
+
+// //主题色-按钮
+// .primary-btn {
+//   background: $color-primary !important;
+//   // color: $color-white-text;
+// }
+
+// // 主题色 -文字
+// .primary-text {
+//   color: $color-primary;
+// }
+
+// //主题色-按钮-描边/轮廓
+// .primary-btn__outline {
+//   border: 1px solid $color-primary !important;
+// }
+
+// .nowrap {
+//   white-space: nowrap !important; /* 防止文本换行 */
+// }
+
+// // 单行文本省略
+// .single-line-ellipsis {
+//   @extend .nowrap;
+//   overflow: hidden; /* 隐藏超出的文本 */
+//   text-overflow: ellipsis; /* 显i示省略号 */
+// }
+// @mixin single_line_ellipsis() {
+//   @extend .single-line-ellipsis;
+// }
+
+// // 两行文本省略
+// .two-line-ellipsis {
+//   white-space: initial;
+//   display: -webkit-box; /* 使其为 flex 布局 */
+//   -webkit-box-orient: vertical; /* 垂直方向排列 */
+//   -webkit-line-clamp: 2; /* 限制显示 2 行 */
+//   overflow: hidden; /* 隐藏超出的文本 */
+//   text-overflow: ellipsis; /* 显示省略号 */
+//   // word-break: break-all; /* 强制长单词或数字换行 */
+//   // word-wrap: break-word; // 会导致省略号失效 */
+// }
+
+// /* 保证长字符串能自动换行 */
+// @mixin break_word() {
+//   word-wrap: break-word; /* 老属性，兼容性好 */
+//   word-break: break-all; /* 可以在任意位置换行 */
+//   overflow-wrap: anywhere; /* 新标准，支持性越来越好 */
+// }
+
+// .break-word {
+//   @include break_word();
+// }
+
+// // 禁止触摸动作
+// .touch-action {
+//   touch-action: none; /* 禁止手势操作 */
+// }
+
+// // page padding/ 页面内容区padding
+// @mixin page_padding() {
+//   // bottom 0 在布局中固定了底部距离
+//   padding: $padding 12px 0;
+// }
+
+// // 内容区 统一俩边16px
+// @mixin content_padding() {
+//   padding: 12px $padding;
+// }
+
+// // 浅色的btn-disabled
+// .btn-disabled-1 {
+//   background-color: #f2f3f5;
+//   color: #888b94 !important;
+//   // text-decoration-color: #888b94; /* 设置下划线颜色 */
+// }
+
+// .box__outline {
+//   border: 1px solid $color-border !important;
+// }
+
+// @mixin card-style() {
+//   background-color: $color-background;
+//   margin-bottom: 12px;
+
+//   &:last-child {
+//     margin-bottom: 0;
+//   }
+// }
+
+// // 固定的样式
+// .view-top-fixed {
+//   width: 100%;
+//   position: fixed;
+//   // top: var(--header-height); // 使用动态设置的头部高度
+//   left: 0;
+//   z-index: 101; // 确保菜单在其他元素之上
+//   box-shadow: 0 0px 1px rgba(0, 0, 0, 0.1); // 为固定菜单添加阴影效果
+//   transition: top 0.3s ease; // 添加平滑的过渡动画
+// }
+
+// .textarea-style {
+//   @extend .box__outline;
+//   margin-top: 12px;
+//   padding: 8px !important;
+//   border-radius: 5px;
+//   height: 56px;
+//   overflow: hidden;
+//   font-size: 14px;
+// }
+
+// // ✅ 隐藏滚动条
+// .noneScrollbar {
+//   // display: flex;
+//   // overflow-x: scroll;
+
+//   /* Firefox */
+//   scrollbar-width: none;
+//   /* IE / Edge 老版本 */
+//   -ms-overflow-style: none;
+//   /* Chrome / Safari / 新版 Edge */
+//   &::-webkit-scrollbar {
+//     display: none;
+//   }
+//   ::-webkit-scrollbar {
+//     display: none;
+//   }
+// }

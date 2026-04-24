@@ -1,0 +1,17 @@
+{
+  "name": "en-US",
+  "common": {
+    "appName": "uView Pro Starter",
+    "home": "Home",
+    "about": "About",
+    "settings": "Settings",
+    "logout": "Logout",
+    "confirm": "OK",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "noData": "No Data",
+    "copySuccess": "Link copied, please open browser to paste and visit",
+    "copyCommandSuccess": "Command copied to clipboard",
+    "jumpFailed": "Navigation failed"
+  }
+}

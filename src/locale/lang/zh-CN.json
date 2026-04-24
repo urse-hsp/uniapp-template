@@ -1,0 +1,17 @@
+{
+  "name": "zh-CN",
+  "common": {
+    "appName": "uView Pro 启动项目",
+    "home": "首页",
+    "about": "关于",
+    "settings": "设置",
+    "logout": "退出登录",
+    "confirm": "确定",
+    "cancel": "取消",
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "copySuccess": "链接已复制，请打开浏览器粘贴访问",
+    "copyCommandSuccess": "命令已复制到剪贴板",
+    "jumpFailed": "跳转失败"
+  }
+}
