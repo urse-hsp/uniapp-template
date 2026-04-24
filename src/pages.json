@@ -9,14 +9,21 @@
 		}
 	],
 	"globalStyle": {
-		"navigationBarTextStyle": "black",
+		"backgroundColor": "@bgColor",
+		"backgroundColorBottom": "@bgColorBottom",
+		"backgroundColorTop": "@bgColorTop",
+		"backgroundTextStyle": "@bgTxtStyle",
+		"navigationBarBackgroundColor": "#000000",
+		"navigationBarTextStyle": "@navTxtStyle",
 		"navigationBarTitleText": "project",
-		"navigationBarBackgroundColor": "#F8F8F8",
-		"backgroundColor": "#F8F8F8",
 		"navigationStyle": "custom"
 	},
 	"tabBar": {
 		// "custom": true,  // 自定义tabbar只对小程序生效
+		"color": "@tabFontColor",
+		"selectedColor": "@tabSelectedColor",
+		"backgroundColor": "@tabBgColor",
+		"borderStyle": "@tabBorderStyle",
 		"list": [
 			{
 				"pagePath": "pages/home/index"
@@ -28,5 +35,6 @@
 	},
 	"easycom": {
 		"autoscan": true
-	}
+	},
+	"subPackages": []
 }

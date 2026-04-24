@@ -1,5 +1,5 @@
 <template>
-  <app-page class="content" show-tabbar>
+  <app-page show-tabbar>
     <image class="logo" src="/static/logo.png" />
     <view class="text-area">
       <text class="title">{{ title }}888</text>
@@ -54,11 +54,6 @@ import { useTheme } from 'uview-pro'
 import { $u, useLocale } from 'uview-pro'
 
 const { t } = useLocale()
-
-const { themes } = useTheme()
-
-console.log(themes, 'themes')
-
 const counterStore = useCounterStore()
 
 const title = ref('Hello')
@@ -70,7 +65,6 @@ const title = ref('Hello')
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  // background: $uni-color-primary;
 }
 
 .logo {
