@@ -17,7 +17,7 @@
             }
         },
         "usingComponents": true,
-        "nvueStyleCompiler": "uni-app",
+        "nvueStyleCompiler": "project",
         "compilerVersion": 3,
         "splashscreen": {
             "alwaysShowBeforeRender": true,
